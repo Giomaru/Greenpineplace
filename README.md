@@ -1,10 +1,12 @@
 # Greenpine Place
 
+**Demo en vivo:** https://greenpineplace.giomaru.workers.dev · Panel: [/admin](https://greenpineplace.giomaru.workers.dev/admin) (botón «Llenar datos de demo»)
+
 ![Sitio web de Greenpine Place](preview.png)
 
 Web para una empresa ficticia de locales para eventos en Lima: nueve espacios (jardines, salones y terrazas), galería, solicitudes de visita y de evento, y un panel privado para gestionar reservas sin cruces de horario.
 
-**Tecnologías:** Node.js (sin dependencias externas) · HTML, CSS y JavaScript · Contraseñas con scrypt y sal, cookies HttpOnly/SameSite, control de origen y límite de intentos · Pruebas automatizadas · Imágenes generadas con IA
+**Tecnologías:** Node.js (sin dependencias externas) · Cloudflare Workers + Durable Objects · HTML, CSS y JavaScript · Contraseñas con scrypt y sal, cookies HttpOnly/SameSite, control de origen y límite de intentos · Pruebas automatizadas · Imágenes generadas con IA
 
 Proyecto de demostración de **[WebFons](https://webfons.com)**, desarrollado por **[Giomar Ramirez](https://github.com/Giomaru)**.
 
@@ -30,7 +32,14 @@ En local la demo se sirve solo en la interfaz del equipo. WhatsApp y redes esper
 
 ## Publicarla
 
-`render.yaml` la despliega en Render (plan gratuito) con `HOST=0.0.0.0`, `TRUST_PROXY=1` (el límite de intentos usa la IP real del visitante) y `DEMO_ADMIN=1`, que deja creada la cuenta compartida `demo` al arrancar: así nadie puede tomar la administración en el primer acceso. Las solicitudes se reinician con cada despliegue.
+La demo en vivo corre en **Cloudflare Workers** (plan gratuito): `npm run deploy`.
+
+- `dist/` se sirve como archivos estáticos desde el CDN de Cloudflare.
+- La API, las sesiones y el panel pasan por `worker/index.js`, que replica la lógica de `server.cjs` dentro de un **Durable Object**: una sola instancia con su propio almacenamiento, donde se guardan las solicitudes. Las sesiones viven en su memoria, igual que en el servidor Node.
+- La cuenta compartida `demo` queda creada desde el arranque, así nadie puede tomar la administración en el primer acceso. Las cookies llevan `Secure` y el límite de intentos usa la IP real del visitante (`CF-Connecting-IP`).
+- Para probar la versión de Cloudflare en local: `npx wrangler dev`.
+
+El servidor Node también puede publicarse en cualquier hosting con `HOST=0.0.0.0`, `TRUST_PROXY=1` y `DEMO_ADMIN=1`.
 
 ## Dirección creativa
 

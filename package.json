@@ -7,6 +7,7 @@
     "dev": "node server.cjs",
     "start": "node server.cjs",
     "check": "node --check server.cjs && node --check dist/app.js && node --check dist/admin.js && node --check dist/login.js",
-    "test": "node test-server.cjs"
+    "test": "node test-server.cjs",
+    "deploy": "npx wrangler@4 deploy"
   }
 }
