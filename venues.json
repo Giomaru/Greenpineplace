@@ -1,0 +1,92 @@
+[
+  {
+    "id": "garden",
+    "category": "garden",
+    "name": "El Jardín de los Pinos",
+    "capacity": 250,
+    "image": "assets/garden.png",
+    "feature": "Naturaleza & luz cálida",
+    "type": "JARDÍN AL AIRE LIBRE",
+    "area": "PACHACÁMAC · LIMA"
+  },
+  {
+    "id": "garden-olivos",
+    "category": "garden",
+    "name": "Jardín de los Olivos",
+    "capacity": 150,
+    "image": "assets/garden-olivos.png",
+    "feature": "Verde & encuentros íntimos",
+    "type": "JARDÍN AL AIRE LIBRE",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  },
+  {
+    "id": "garden-bosque",
+    "category": "garden",
+    "name": "El Bosque Encantado",
+    "capacity": 200,
+    "image": "assets/garden-bosque.png",
+    "feature": "Pinos & noches de celebración",
+    "type": "JARDÍN AL AIRE LIBRE",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  },
+  {
+    "id": "indoor",
+    "category": "indoor",
+    "name": "Casa de Cristal",
+    "capacity": 120,
+    "image": "assets/interior.png",
+    "feature": "Luz natural & elegancia",
+    "type": "SALÓN DE EVENTOS",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  },
+  {
+    "id": "indoor-magnolia",
+    "category": "indoor",
+    "name": "Salón Magnolia",
+    "capacity": 180,
+    "image": "assets/indoor-magnolia.png",
+    "feature": "Celebraciones & amplitud",
+    "type": "SALÓN DE EVENTOS",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  },
+  {
+    "id": "indoor-orangerie",
+    "category": "indoor",
+    "name": "La Orangerie",
+    "capacity": 90,
+    "image": "assets/indoor-orangerie.png",
+    "feature": "Ambiente íntimo & detalles",
+    "type": "SALÓN DE EVENTOS",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  },
+  {
+    "id": "terrace",
+    "category": "terrace",
+    "name": "La Terraza",
+    "capacity": 80,
+    "image": "assets/terrace.png",
+    "feature": "Celebraciones íntimas",
+    "type": "TERRAZA & JARDÍN",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  },
+  {
+    "id": "terrace-mirador",
+    "category": "terrace",
+    "name": "Terraza El Mirador",
+    "capacity": 100,
+    "image": "assets/terrace-mirador.png",
+    "feature": "Vistas al jardín & atardeceres",
+    "type": "TERRAZA & JARDÍN",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  },
+  {
+    "id": "terrace-pergola",
+    "category": "terrace",
+    "name": "La Pérgola",
+    "capacity": 60,
+    "image": "assets/terrace-pergola.png",
+    "feature": "Encuentros & luz cálida",
+    "type": "TERRAZA & JARDÍN",
+    "area": "LIMA · UBICACIÓN POR DEFINIR"
+  }
+]

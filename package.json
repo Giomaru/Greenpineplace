@@ -1,0 +1,12 @@
+{
+  "name": "greenpine-place",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Greenpine Place — demo de espacios para eventos en Lima",
+  "scripts": {
+    "dev": "node server.cjs",
+    "start": "node server.cjs",
+    "check": "node --check server.cjs && node --check dist/app.js && node --check dist/admin.js && node --check dist/login.js",
+    "test": "node test-server.cjs"
+  }
+}
