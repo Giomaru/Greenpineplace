@@ -6,7 +6,7 @@ Web para una empresa ficticia de locales para eventos en Lima: nueve espacios (j
 
 **Tecnologías:** Node.js (sin dependencias externas) · HTML, CSS y JavaScript · Contraseñas con scrypt y sal, cookies HttpOnly/SameSite, control de origen y límite de intentos · Pruebas automatizadas · Imágenes generadas con IA
 
-Proyecto de demostración de **[WebFons](https://webfons.com)**, desarrollado por **[Giomar Ramírez](https://github.com/Giomaru)**.
+Proyecto de demostración de **[WebFons](https://webfons.com)**, desarrollado por **[Giomar Ramirez](https://github.com/Giomaru)**.
 
 Demo de una web de locales para eventos en Lima. El proyecto está directamente en esta carpeta. No requiere instalar dependencias.
 
