@@ -26,7 +26,11 @@ El botón «Llenar datos de demo» completa una cuenta de prueba compartida. No 
 
 `npm test` comprueba autenticación, protección de rutas, validaciones, disponibilidad, persistencia y cierre de sesión con un servidor y datos temporales separados. `npm run check` revisa sintaxis.
 
-Esta demo se sirve solo en la interfaz local del equipo. WhatsApp y redes esperan datos oficiales; no se envían correos ni se procesan pagos. Usa datos ficticios. La primera configuración debe completarse antes de cualquier despliegue accesible a terceros. El sitio necesita el servidor Node; no funciona como un alojamiento puramente estático.
+En local la demo se sirve solo en la interfaz del equipo. WhatsApp y redes esperan datos oficiales; no se envían correos ni se procesan pagos. Usa datos ficticios. El sitio necesita el servidor Node; no funciona como un alojamiento puramente estático.
+
+## Publicarla
+
+`render.yaml` la despliega en Render (plan gratuito) con `HOST=0.0.0.0`, `TRUST_PROXY=1` (el límite de intentos usa la IP real del visitante) y `DEMO_ADMIN=1`, que deja creada la cuenta compartida `demo` al arrancar: así nadie puede tomar la administración en el primer acceso. Las solicitudes se reinician con cada despliegue.
 
 ## Dirección creativa
 
